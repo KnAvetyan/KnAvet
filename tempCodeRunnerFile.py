@@ -1,6 +1,8 @@
-numbers=[14, 5, 29, 8, 42, 19]
-max_num=numbers[0]
-for item in numbers:
-    if item>max_num:
-        max_num=item
-print (max_num) 
+set_1={"apple", "banana", "cherry"}
+set_2={"orange", "kiwi", "banana"}
+set_3=set_1|set_2
+set_4=set_1&set_2
+set_5=set_1-set_2
+print(set_3)
+print(set_4)
+print(set_5)
